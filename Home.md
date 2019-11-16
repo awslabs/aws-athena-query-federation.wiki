@@ -1,0 +1,20 @@
+# Amazon Athena Query Federation
+
+The Amazon Athena Query Federation SDK allows you to customize Amazon Athena with your own code. This enables you to integrate with new data sources, proprietary data formats, or build in new user defined functions. Initially these customizations will be limited to the parts of a query that occur during a TableScan operation but will eventually be expanded to include other parts of the query execution plan using the same easy to understand interface. 
+
+We've written integrations with more than 20 databases, storage formats, and live APIs in order to refine this interface and balance flexibility with ease of use. We hope that making this SDK and initial set of connectors Open Source will allow us to continue to improve the experience and performance of Athena Query Federation.
+
+This functionality is currently in **Public Preview** while customers provide us feedback on usability, ease of using the service or building new connectors. We do not recommend that you use these connectors in production or use this preview to make assumptions about the performance of Athena’s Federation features. As we receive more feedback, we will make improvements to the preview and lift raise limits associated with query/connector performance, APIs, SDKs, and user experience. The best way to understand the performance of Athena Data Source Connectors is to run a benchmark when they become generally available (GA) or review our performance guidance.
+
+### Useful Pages
+
+1. [Available Connectors](full-URL-of-wiki-page)
+1. [How To Build A Connector or UDF]()
+1. [Gathering diagnostic info for support]()
+1. [Frequently Asked Questions]()
+1. [Common Problems]()
+1. [Installation Pre-requisites]()
+
+#### We Are Hiring!
+
+One of our goals in making this project Open Source was to empower our customers to customize/extend/contribute. If you'd like the opportunity to contribute even more, we have openings for Software Engineers, Managers, and Solutions Architects in Seattle and NYC. [Here are just a few of available opportunities](https://www.amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&business_category[]=amazon-web-services&distanceType=Mi&radius=24km&latitude=40.71455&longitude=-74.00714&loc_group_id=&loc_query=New%20York%2C%20United%20States&base_query=athena&city=New%20York&country=USA&region=New%20York&county=New%20York&query_options=&) to work with our team and shape this and other projects.
