@@ -9,11 +9,12 @@ This functionality is currently in **Public Preview** while customers provide us
 ### Useful Pages
 
 1. [Available Connectors](https://github.com/awslabs/aws-athena-query-federation/wiki/Available-Connectors)
-1. [How To Build A Connector or UDF]()
-1. [Gathering diagnostic info for support]()
-1. [Frequently Asked Questions]()
-1. [Common Problems]()
-1. [Installation Pre-requisites]()
+1. [How To Build A Connector or UDF](How_To_Build_A_Connector_or_UDF)
+1. [Gathering diagnostic info for support](Gather_Diagnostic_Info)
+1. [Frequently Asked Questions](FAQ)
+1. [Common Problems](Common_Problems)
+1. [Installation Pre-requisites](Installation_Prerequisites)
+1. [Known Limitations & Open Issues](Limitations_And_Issues)
 
 #### We Are Hiring!
 
