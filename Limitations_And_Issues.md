@@ -1,0 +1,1 @@
+There are no known issues at this time, please consult our [FAQ](https://github.com/awslabs/aws-athena-query-federation/wiki/FAQ) for answers to commonly asked questions.
