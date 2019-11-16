@@ -9,7 +9,7 @@ A: Please refer to: [Available Connectors](https://github.com/awslabs/aws-athena
 
 **Q: What limitations come with using Lambda for _BigData_?**
 
-A: The most relevant restrictions are the 15 minute max runtime and 3GB max memory available to any given Lambda Invocation. If the source system that your are federating to supports partitioning or parallel scans, Athena will use multiple Lambda invocations to extend both the max runtime and total working memory available to the connector. Since Athena's execution engine is only delegating Table Scan operations to your connector, your query can actually run much longer than 15 minutes and use considerably more memory than 3GB. These restrictions only apply to the fragments of the SQL Table Scan operations that Athena delegates to Lambda. 
+A: The most relevant restrictions are the 15 minute max runtime and 3GB max memory available to any given Lambda Invocation. If the source system that your are federating to supports partitioning or parallel scans, Athena will use multiple Lambda invocations to extend both the max runtime and total working memory available to the connector. Since Athena's execution engine is only delegating Table Scan operations to your connector, your query can actually run much longer than 15 minutes and use considerably more memory than 3GB. These restrictions only apply to the fragments of the SQL Table Scan operations that Athena delegates to Lambda. A less obvious limit imposed by Lambda relates to how your Lambda function sends data to Athena. Lambda does not support streaming responses and also limits response (and request) sizes to ~6MB. The Athena Query Federation SDK will automatically encrypt and spill large response to S3 in batches that allow Athena's engine to pipeline reads and improve performance. You own and configure the S3 bucket that is used for spill as well as the encryption key source (KMS or /dev/random) that should be used for any spilled data.
 
 ***
 
@@ -18,7 +18,6 @@ A: The most relevant restrictions are the 15 minute max runtime and 3GB max memo
 A: A 'Connector' is a piece of code that can translate between your target data source and Athena. Today this code is expected to run in an AWS Lambda function but in the future we hope to offer more options. You can think of a connector as an extension of Athena's query engine. Athena will delegate portions of the federated query plan to your connector.
 
 For more a more detailed explanation of the functionality that comprises a connector see: [MetadataHandler](MetadataHandler), [RecordHandler](RecordHandler), [UserDefinedFunctionHandler](UserDefinedFunctionHandler) 
-
 
 ***
 
@@ -38,7 +37,13 @@ An important thing to understand is that the Athena Query Federation SDK offers 
 
 **Q: What kinds of predicates does Athena support when applying Partition Pruning or Predicate Pushdown?**
 
+Only associative predicates are supported. Where relevant, Athena will supply you with the associative portion of the query predicate so that you can perform filtering or push the predicate into your source system for even better performance. It is important to note that the predicate is not always the query's full predicate. For example, if the query's predicate was "where (col0 < 1 or col1 < 10) and col2 + 10 < 100 and function(col3) > 19" only the "col0 < 1 or col1 < 10" will be supplied to you at this time. We are still considering the best form for supplying connectors with a more complete view of the query and its predicate. We expect a future release to provide full predicates to connectors and lets the connector decide which parts of the predicate it is capable of applying. 
 
+***
+
+**Q: Does Athena send query limits (e.g. select * from table limit 100) to connectors?**
+
+No but this is something we are considering. It is not always possible to extract a semantically correct limit to send to your connector. For example, if the limit needs to be applied after a join or a function/aggregation which is not available in your connector then Athena will not know in advance how many rows your connector should read. Additionally, if you cancel your query or the query fails you will want to stop your connector's scan. Today, Lambda does not offer the ability to cancel an invocation. To reduce overscan we've instead built into the Athena Query Federation SDK a way for you to know when your connector can stop scanning. Athena will already avoid calling your Lambda for unnecessary splits once the query has scanned enough data but you can use [QueryStatusChecker](https://github.com/awslabs/aws-athena-query-federation/blob/master/athena-federation-sdk/src/main/java/com/amazonaws/athena/connector/lambda/QueryStatusChecker.java) to exit your Lambda early. You can see examples of how to use this facility in any of the connectors in this repository.
 
 ***
 
