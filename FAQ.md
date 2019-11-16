@@ -1,7 +1,9 @@
 
+***
+
 **Q: Where data sources are supported?**
 
-Please refer to: [Available Connectors](https://github.com/awslabs/aws-athena-query-federation/wiki/Available-Connectors) or look at the module list in the root of our [github repository](https://github.com/awslabs/aws-athena-query-federation).
+A: Please refer to: [Available Connectors](https://github.com/awslabs/aws-athena-query-federation/wiki/Available-Connectors) or look at the module list in the root of our [github repository](https://github.com/awslabs/aws-athena-query-federation).
 
 ***
 
@@ -16,5 +18,20 @@ A: The most relevant restrictions are the 15 minute max runtime and 3GB max memo
 A: A 'Connector' is a piece of code that can translate between your target data source and Athena. Today this code is expected to run in an AWS Lambda function but in the future we hope to offer more options. You can think of a connector as an extension of Athena's query engine. Athena will delegate portions of the federated query plan to your connector.
 
 For more a more detailed explanation of the functionality that comprises a connector see: [MetadataHandler](MetadataHandler), [RecordHandler](RecordHandler), [UserDefinedFunctionHandler](UserDefinedFunctionHandler) 
+
+
+***
+
+**Q: I'd like to connector to XYZ, but XYZ is not in the list of available connectors, what should I do?**
+
+A: The Amazon Athena Query Federation SDK allows you to customize Amazon Athena with your own code. This enables you to integrate with new data sources, proprietary data formats, or build in new user defined functions. If you are comfortable developing your own connector, we recommend going through our [Getting Started Guide](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-example). 
+
+Alternatively, you can [raise an issue](https://github.com/awslabs/aws-athena-query-federation/issues) and let us know what data source you feel would be valuable for us to support.
+
+***
+
+**Q: What connectivity / networking requirements are there for Athena Federation?**
+
+A: From the outset we expected that customers wanting to run federated queries would have a diverse technology landscape, potentially compromised of many micro-services and application specific VPCs which created islands of data. As such, Athena has no specific networking requirement in order to federate queries across your sources. Instead, Athena gives you the freedom to deploy connectors as Lambda functions in the appropriate VPC(s) that will enable the connector to communicate with your source. For example, you can deploy 3 different copies of the JDBC connector in order to have Athena join across MySQL in VPC1 and Redshift in VPC2 and lastly Postgres in VPC3. At no point would Athena be able to speak directly to these VPCs nor would these VPCs require any peering or connectivity to each-other. 
 
 ***
