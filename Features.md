@@ -1,4 +1,4 @@
-
+For a complete and up to date list see the Athena Query Federation SDK [README.md](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-federation-sdk). A summary of the most prominent features can be found below.
 
 * **Federated Metadata** - It is not always practical to centralize table metadata in a centralized meta-store. As such, this SDK allows Athena to delegate portions of its query planning to your connector in order to retrieve metadata about your data source.
 * **Federated Scalar Batch Functions** - If you have a transformation that can be applied to a row and produce a new column value, you can use Athena Query Federation to add your own custom User Defined Function. Some common examples are: decrypting an encrypted column and masking the result value, resolving an IP Address into a geolocation.
