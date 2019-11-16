@@ -8,6 +8,7 @@ This functionality is currently in **Public Preview** while customers provide us
 
 ### Useful Pages
 
+1. [Quick Start Guide](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-example)
 1. [Available Connectors](https://github.com/awslabs/aws-athena-query-federation/wiki/Available-Connectors)
 1. [How To Build A Connector or UDF](How_To_Build_A_Connector_or_UDF)
 1. [Gathering diagnostic info for support](Gather_Diagnostic_Info)
