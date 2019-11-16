@@ -4,7 +4,7 @@ The Connector Validator emulates the calls that Athena will make to your Lambda 
     select * from <database>.<table> where <optional constraint>. The goal of this tool is to help you troubleshoot connectors by giving you visibility of what 'Athena' would see. You can run this tool by using the helper script in the tools directory of this repository. Usage details can be found below.
 
 ```bash
-usage: ./validate_connector.sh --lambda-func lambda_func [--record-func record_func] [--catalog catalog] [--schema schema [--table table
+usage: ./validate_connector.sh --lambda-func lambda_func [--catalog catalog] [--schema schema [--table table
                                [--constraints constraints]]] [--planning-only] [--help]
  -c,--constraints <arg>   A comma-separated list of field/value pair constraints to be applied when reading metadata and records from the Lambda
                           function to be validated
