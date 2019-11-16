@@ -1,14 +1,15 @@
 # Available Connectors
 
-1. [AWS CMDB Connector](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-aws-cmdb) - This connector enables Amazon Athena to communicate with various AWS Services (EC2, RDS, EMR, S3, etc...), making your AWS Resource inventory accessible via SQL.
-1. [DocumentDB Connector](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-docdb) - This connector enables Amazon Athena to communicate with your DocumentDB instance(s), making your DocumentDB data accessible via SQL. The also works with any MongoDB compatible endpoint.
-1. [HBase Connector](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-hbase) - This connector enables Amazon Athena to communicate with your HBase instance(s), making your HBase data accessible via SQL.
-1. [JDBC Connector](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-jdbc) - This connector enables Amazon Athena to access your JDBC compliant database. At launch this connector supports MySQL, Postgres, and Redshift. For the latest list, check the connector's README.md.
-1. [Redis Connector](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-redis) - This connector enables Amazon Athena to communicate with your Redis instance(s), making your Redis data accessible via SQL.
-1. [BigQuery Connector](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-bigquery) - This connector enables Amazon Athena to communicate with BigQuery.
+1. [AWS CMDB](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-aws-cmdb) - This connector enables Amazon Athena to communicate with various AWS Services (EC2, RDS, EMR, S3, etc...), making your AWS Resource inventory accessible via SQL.
+1. [DynamoDB](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-dynamodb) - This connector enables Amazon Athena to communicate with DynamoDB, making your tables accessible via SQL.
+1. [DocumentDB](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-docdb) - This connector enables Amazon Athena to communicate with your DocumentDB instance(s), making your DocumentDB data accessible via SQL. The also works with any MongoDB compatible endpoint.
+1. [HBase](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-hbase) - This connector enables Amazon Athena to communicate with your HBase instance(s), making your HBase data accessible via SQL.
+1. [JDBC](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-jdbc) - This connector enables Amazon Athena to access your JDBC compliant database. At launch this connector supports MySQL, Postgres, and Redshift. For the latest list, check the connector's README.md.
+1. [Redis](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-redis) - This connector enables Amazon Athena to communicate with your Redis instance(s), making your Redis data accessible via SQL.
+1. [BigQuery](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-bigquery) - This connector enables Amazon Athena to communicate with BigQuery.
 1. [Cloudwatch Logs](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-cloudwatch) - This connector enables Amazon Athena to communicate with Cloudwatch, making your log data accessible via SQL.
 1. [Cloudwatch Metrics](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-cloudwatch-metrics) - This connector enables Amazon Athena to communicate with Cloudwatch Metrics, making your metrics data accessible via SQL.
-1. [TPCDS Connector](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-tpcds) - This connector enables Amazon Athena to communicate with a source of randomly generated TPC-DS data for use in benchmarking and functional testing.
+1. [TPCDS](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-tpcds) - This connector enables Amazon Athena to communicate with a source of randomly generated TPC-DS data for use in benchmarking and functional testing.
 
 Something missing? Have an idea for a source we should add? [Raise an issue](https://github.com/awslabs/aws-athena-query-federation/issues) and let us know.
 
