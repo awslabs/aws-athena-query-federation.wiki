@@ -17,6 +17,14 @@ This functionality is currently in **Public Preview** while customers provide us
 1. [Installation Pre-requisites](Installation_Prerequisites)
 1. [Known Limitations & Open Issues](Limitations_And_Issues)
 
+### Helpful Videos
+
+1. Insert Quick Start Video
+1. Insert Workshop Video
+1. Insert DocumentDB Video
+1. Insert Athena Talk Video
+1. Insert Analytics Talk Video
+
 #### We Are Hiring!
 
 One of our goals in making this project Open Source was to empower our customers to customize/extend/contribute. If you'd like the opportunity to contribute even more, we have openings for Software Engineers, Managers, and Solutions Architects in Seattle and NYC. [Here are just a few of available opportunities](https://www.amazon.jobs/en/search?offset=0&result_limit=10&sort=relevant&business_category[]=amazon-web-services&distanceType=Mi&radius=24km&latitude=40.71455&longitude=-74.00714&loc_group_id=&loc_query=New%20York%2C%20United%20States&base_query=athena&city=New%20York&country=USA&region=New%20York&county=New%20York&query_options=&) to work with our team and shape this and other projects.
