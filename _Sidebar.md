@@ -1,5 +1,7 @@
+1. [Intro Video - TBD]()
 1. [Quick Start Guide](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-example)
 1. [Available Connectors](https://github.com/awslabs/aws-athena-query-federation/wiki/Available-Connectors)
+1. [Federation Features](Features)
 1. [How To Build/Deploy](How_To_Build_A_Connector_or_UDF)
 1. [Frequently Asked Questions](FAQ)
 1. [Common Problems](Common_Problems)
