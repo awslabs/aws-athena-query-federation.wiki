@@ -22,6 +22,26 @@ For more a more detailed explanation of the functionality that comprises a conne
 
 ***
 
+**Q: How does Athena Query Federation make use of Apache Arrow?**
+
+A: Any time Athena and your connector/UDF need to exchange Schema or typed data (e.g. row data), Apache Arrow is used. More precisely, Apache Arrow is used in the following situations:
+
+1. Table Schema uses Apache Arrow Schema
+1. Query Projection uses Apache Arrow Schema
+1. Predicate Constraints uses Apache Arrow Record Batches to hold the typed values of the constraints.
+1. Partition List uses Apache Arrow Record Batches since Partitions almost always correspond to specific values of certain columns (e.g. partition columns).
+1. Row Data is communicated using Apache Arrow Record Batches for both UDFs and Connectors.
+
+An important thing to understand is that the Athena Query Federation SDK offers a set of utilities (e.g. [BlockUtils](https://github.com/awslabs/aws-athena-query-federation/blob/master/athena-federation-sdk/src/main/java/com/amazonaws/athena/connector/lambda/data/BlockUtils.java), [S3BlockSpiller](https://github.com/awslabs/aws-athena-query-federation/blob/master/athena-federation-sdk/src/main/java/com/amazonaws/athena/connector/lambda/data/S3BlockSpiller.java), [Projectors](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-federation-sdk/src/main/java/com/amazonaws/athena/connector/lambda/data/projectors)) that make working with Apache Arrow easier for beginners but add overhead from type boxing and coercion. For non-columnar sources the overhead is often negligible but for source that can take better advantage of Apache Arrow's native interfaces we plan to offer a [more appropriate abstraction](https://github.com/awslabs/aws-athena-query-federation/issues/1). The SDK also allows you to bypass these abstracts and make direct use of Apache Arrow, we try not to be prescriptive. 
+
+***
+
+**Q: What kinds of predicates does Athena support when applying Partition Pruning or Predicate Pushdown?**
+
+
+
+***
+
 **Q: I'd like to connector to XYZ, but XYZ is not in the list of available connectors, what should I do?**
 
 A: The Amazon Athena Query Federation SDK allows you to customize Amazon Athena with your own code. This enables you to integrate with new data sources, proprietary data formats, or build in new user defined functions. If you are comfortable developing your own connector, we recommend going through our [Getting Started Guide](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-example). 
