@@ -17,6 +17,7 @@ This functionality is currently in **Public Preview** while customers provide us
 1. [Common Problems](Common_Problems)
 1. [Installation Pre-requisites](Installation_Prerequisites)
 1. [Known Limitations & Open Issues](Limitations_And_Issues)
+1. [Predicate Pushdown How-To](Predicate-Pushdown-How-To)
 
 ### Helpful Videos
 
