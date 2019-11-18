@@ -1,1 +1,3 @@
 There are no known issues at this time, please consult our [FAQ](https://github.com/awslabs/aws-athena-query-federation/wiki/FAQ) for answers to commonly asked questions.
+
+1. [Federated Identity Not Always Populated](https://github.com/awslabs/aws-athena-query-federation/issues/26) - Certain call patterns will result in calls to your UDF or Connector which lack a principal arn or contain a principal arn of 'unknown'.
