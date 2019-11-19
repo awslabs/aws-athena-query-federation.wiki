@@ -13,6 +13,18 @@ A: Please refer to: [Supported Data Types](https://github.com/awslabs/aws-athena
 
 ***
 
+**Q: How do I view available databases, tables, columns, etc...?**
+
+A: You can run Hive compliant DDL statements against federated sources. We've also extended the Hive DDL grammar so you can run DDLs without registering your datasource. Some examples are below.
+
+```sql
+show databases in `lambda:<function_name>`;
+show tables in `lambda:<function_name>`.<database>;
+describe `lambda:<function_name>`.<database>.<table>;
+```
+
+***
+
 **Q: What limitations come with using Lambda for _BigData_?**
 
 A: The most relevant restrictions are the 15 minute max runtime and 3GB max memory available to any given Lambda Invocation. In practice we've not found these to be a limiting factor for most data sources. If the source system that you are federating to supports partitioning or parallel scans, Athena will use multiple Lambda invocations to extend both the max runtime and total working memory available to the connector. Since Athena's execution engine is only delegating Table Scan operations to your connector, your query can actually run much longer than 15 minutes and use considerably more memory than 3GB. These restrictions only apply to the fragments of the SQL Table Scan operations that Athena delegates to Lambda. A less obvious limit imposed by Lambda relates to how your Lambda function sends data to Athena. Lambda does not support streaming responses and also limits response (and request) sizes to ~6MB. The Athena Query Federation SDK will automatically encrypt and spill large response to S3 in batches that allow Athena's engine to pipeline reads and improve performance. You own and configure the S3 bucket that is used for spill as well as the encryption key source (KMS or /dev/random) that should be used for any spilled data.
