@@ -6,7 +6,6 @@
 1. [HBase](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-hbase) - This connector enables Amazon Athena to communicate with your HBase instance(s), making your HBase data accessible via SQL.
 1. [JDBC](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-jdbc) - This connector enables Amazon Athena to access your JDBC compliant database. At launch this connector supports MySQL, Postgres, and Redshift. For the latest list, check the connector's README.md.
 1. [Redis](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-redis) - This connector enables Amazon Athena to communicate with your Redis instance(s), making your Redis data accessible via SQL.
-1. [BigQuery](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-bigquery) - This connector enables Amazon Athena to communicate with BigQuery.
 1. [Cloudwatch Logs](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-cloudwatch) - This connector enables Amazon Athena to communicate with Cloudwatch, making your log data accessible via SQL.
 1. [Cloudwatch Metrics](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-cloudwatch-metrics) - This connector enables Amazon Athena to communicate with Cloudwatch Metrics, making your metrics data accessible via SQL.
 1. [TPCDS](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-tpcds) - This connector enables Amazon Athena to communicate with a source of randomly generated TPC-DS data for use in benchmarking and functional testing.
@@ -21,7 +20,6 @@ Below are links to Athena's Official Connectors in Severless Application Reposit
 
 * [AthenaDocumentDBConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaDocumentDBConnector)
 * [AthenaDynamoDBConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaDynamoDBConnector)
-* [AthenaBigQueryConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaBigQueryConnector)
 * [AthenaAwsCmdbConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaAwsCmdbConnector)
 * [AthenaCloudwatchConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaCloudwatchConnector)
 * [AthenaJdbcConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaJdbcConnector)
