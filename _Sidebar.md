@@ -1,4 +1,6 @@
 1. [Intro Video - TBD]()
+1. [AWS Docs: Athena Query Federation](https://docs.aws.amazon.com/athena/latest/ug/connect-to-a-data-source.html)
+1. [AWS Docs: Athena UDFs](https://docs.aws.amazon.com/athena/latest/ug/querying-udf.html)
 1. [Quick Start Guide](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-example)
 1. [Available Connectors](https://github.com/awslabs/aws-athena-query-federation/wiki/Available-Connectors)
 1. [Federation Features](Features)
