@@ -14,7 +14,7 @@ Something missing? Have an idea for a source we should add? [Raise an issue](htt
 
 ### Deploying 'Official' Athena Connectors
 
-The Amazon Athena team maintains and updates a set of connectors that can 1-Click deployed via [Serverless Application Repository](https://onsole.aws.amazon.com/serverlessrepo/home/available-applications). Search for applications published with an Author of **Amazon Athena Federation**. This author name is reserved exclusively for Amazon Athena. When you see it, you can rest assured that the application was written, tested, and validated by the Amazon Athena team before being made available.
+The Amazon Athena team maintains and updates a set of connectors that can 1-Click deployed via [Serverless Application Repository](https://console.aws.amazon.com/serverlessrepo/home#/available-applications). Search for applications published with an Author of **Amazon Athena Federation**. This author name is reserved exclusively for Amazon Athena. When you see it, you can rest assured that the application was written, tested, and validated by the Amazon Athena team before being made available.
 
 Below are links to Athena's Official Connectors in Severless Application Repository.
 
