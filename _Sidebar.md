@@ -10,3 +10,4 @@
 1. [Pre-requisites](Installation_Prerequisites)
 1. [Known Limitations](Limitations_And_Issues)
 1. [Gathering Diagnostics](Gather_Diagnostic_Info)
+1. [Java Doc](https://awslabs.github.io/aws-athena-query-federation/)
