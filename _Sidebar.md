@@ -1,4 +1,4 @@
-1. [Intro Video - TBD]()
+1. [Intro Video](https://youtu.be/tZia_5qxPkY)
 1. [AWS Docs: Federation](https://docs.aws.amazon.com/athena/latest/ug/connect-to-a-data-source.html)
 1. [AWS Docs: UDFs](https://docs.aws.amazon.com/athena/latest/ug/querying-udf.html)
 1. [Quick Start Guide](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-example)
