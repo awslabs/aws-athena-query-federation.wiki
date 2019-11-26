@@ -24,11 +24,11 @@ This functionality is currently in **Public Preview** while customers provide us
 
 ### Helpful Videos
 
-1. Insert Quick Start Video
-1. Insert Workshop Video
-1. Insert DocumentDB Video
-1. Insert Athena Talk Video
-1. Insert Analytics Talk Video
+1. [Intro Video](https://youtu.be/tZia_5qxPkY)
+1. Workshop Video - TBD
+1. DocumentDB Video - TBD
+1. Athena Talk Video - TBD
+1. Analytics Talk Video - TBD
 
 #### We Are Hiring!
 
