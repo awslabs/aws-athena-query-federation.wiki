@@ -4,7 +4,7 @@ This tutorial will show you how to use Amazon Athena ML to run a Federated Query
 1. Create a new Role that AWS SageMaker can use to run an Athena query to generate our training dataset, train a new model, and deploy that model to a SageMaker endpoint. To do this, our role should have AamazonAthenaFullAccess, AmazonSageMakerFullAccess, and AmazonS3FullAccess managed policies. Note that in a prouction setting you should scope down the AmazonS3FullAccess policy to include only the buckets that you require for training your model.
 1. Create a new SageMaker notebook using at least an ml.m5.xlarge instance type. Be sure to use the ARN of the role we created in the previous as the IAM Role that this notebook will use when interacting with other AWS Services.
 1. While the SageMaker notebook launches, create an S3 bucket that we can use to store our training data and model.
-1. Once the SageMaker notebook is created, launch the Jupyter notebook and upload the [Tutorial Notebook File](https://github.com/awslabs/aws-athena-query-federation/tree/master/docs/resources) hosting in this repository. right-click save as to get a copy onto your desktop.
+1. Once the SageMaker notebook is created, launch the Jupyter notebook and upload the [right-click and save as this Tutorial Notebook File](https://raw.githubusercontent.com/awslabs/aws-athena-query-federation/master/docs/resources/Athena-ML.ipynb) hosting in this repository. right-click save as to get a copy onto your desktop.
 1. Open the Athena-ML.ipynb notebook.
 1. Update the bucket defined in the first cell of the notebook to use the bucket you created in the above steps.
 1. From the 'Cell' menu at the top of our notebook, select "Run All" to execute all steps in the notebook.
