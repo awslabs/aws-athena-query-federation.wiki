@@ -68,3 +68,19 @@ FROM "lambda:<function_name>".schema1.table1 WHERE year=2017 AND month=11 AND da
 ```
 
 *note that the <function_name> corresponds to the name of your Lambda function.
+
+### Upgrading
+If you've made code changes after deploying a connector or UDF, the steps to upgrade are slightly different.  You have two options:
+#### The SAR route
+1. Increment the Semantic Version in the connector's YAML file (e.g. [here](https://github.com/awslabs/aws-athena-query-federation/blob/afbd6b99445638b05006745f5bc7ad8007a09ffa/athena-dynamodb/athena-dynamodb.yaml#L13))
+2. Run the publish script as described above.
+3. Navigate to the SAR console (you can click on the link that the script outputs).
+4. Click on Available Applications on the left-hand side.
+5. Click on the Private Applications tab.
+6. Check the box "Show apps that create custom IAM roles or resource policies".
+7. Click on AthenaDynamoDBConnector.
+8. Fill out the Application settings form and click Deploy.
+
+#### The Lambda route
+1. Build the connector (and the SDK first if you haven't): `mvn clean install`
+2. Update the Lambda jar directly: `aws lambda update-function-code --function-name <Lambda name> --zip-file fileb://target/athena-<connector>-1.0.jar` (replace \<Lambda name\> with the name of the running Lambda and \<connector\> with the specific connector, e.g. fileb://target/athena-dynamodb-1.0.jar)
