@@ -79,7 +79,8 @@ If you've made code changes after deploying a connector or UDF, the steps to upg
 5. Click on the Private Applications tab.
 6. Check the box "Show apps that create custom IAM roles or resource policies".
 7. Click on AthenaDynamoDBConnector.
-8. Fill out the Application settings form and click Deploy.
+8. Fill out the Application settings form (use the same `SpillBucket` and `AthenaCatalogName`) and click Deploy.
+9. The function will now replace the existing function and updated the stack as needed, but you may have to manually refresh your table list in the Athena UI to reflect changes. Reconnecting the connector is not needed.
 
 #### The Lambda route
 1. Build the connector (and the SDK first if you haven't): `mvn clean install`
