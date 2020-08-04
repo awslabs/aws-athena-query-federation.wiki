@@ -11,7 +11,7 @@
 1. [Cloudwatch Metrics](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-cloudwatch-metrics) - This connector enables Amazon Athena to communicate with Cloudwatch Metrics, making your metrics data accessible via SQL.
 1. [TPCDS](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-tpcds) - This connector enables Amazon Athena to communicate with a source of randomly generated TPC-DS data for use in benchmarking and functional testing.
 
-Connectors for [Amazon Neptune](https://github.com/awslabs/aws-athena-query-federation/pull/222) and [Vertica](https://github.com/awslabs/aws-athena-query-federation/pull/220) are currently in-progress and being actively developed in pull requests linked here.
+Connectors for Amazon Neptune([PR #222](https://github.com/awslabs/aws-athena-query-federation/pull/222)) and Vertica([PR #220](https://github.com/awslabs/aws-athena-query-federation/pull/220)) are currently in-progress and being actively developed in pull requests linked here.
 
 Something missing? Have an idea for a source we should add? [Raise an issue](https://github.com/awslabs/aws-athena-query-federation/issues) and let us know.
 
