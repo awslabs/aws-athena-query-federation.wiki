@@ -3,6 +3,7 @@
 1. [AWS CMDB](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-aws-cmdb) - This connector enables Amazon Athena to communicate with various AWS Services (EC2, RDS, EMR, S3, etc...), making your AWS Resource inventory accessible via SQL.
 1. [DynamoDB](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-dynamodb) - This connector enables Amazon Athena to communicate with DynamoDB, making your tables accessible via SQL.
 1. [DocumentDB](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-docdb) - This connector enables Amazon Athena to communicate with your DocumentDB instance(s), making your DocumentDB data accessible via SQL. The also works with any MongoDB compatible endpoint.
+1. [ElasticSearch](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-elasticsearch) - This connector enabled Amazon Athena to communicate with your elasticsearch instance(s), making your elasticsearch data accessible via SQL.
 1. [HBase](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-hbase) - This connector enables Amazon Athena to communicate with your HBase instance(s), making your HBase data accessible via SQL.
 1. [JDBC](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-jdbc) - This connector enables Amazon Athena to access your JDBC compliant database. At launch this connector supports MySQL, Postgres, and Redshift. For the latest list, check the connector's README.md.
 1. [Redis](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-redis) - This connector enables Amazon Athena to communicate with your Redis instance(s), making your Redis data accessible via SQL.
@@ -12,12 +13,15 @@
 
 Something missing? Have an idea for a source we should add? [Raise an issue](https://github.com/awslabs/aws-athena-query-federation/issues) and let us know.
 
+[Amazon Neptune](https://github.com/awslabs/aws-athena-query-federation/pull/222) and [Vertica](https://github.com/awslabs/aws-athena-query-federation/pull/220) are currently in-progress and being actively developed in pull requests linked here.
+
 ### Deploying 'Official' Athena Connectors
 
 The Amazon Athena team maintains and updates a set of connectors that can 1-Click deployed via [Serverless Application Repository](https://console.aws.amazon.com/serverlessrepo/home#/available-applications). Search for applications published with an Author of **Amazon Athena Federation**. This author name is reserved exclusively for Amazon Athena. When you see it, you can rest assured that the application was written, tested, and validated by the Amazon Athena team before being made available.
 
 Below are links to Athena's Official Connectors in Severless Application Repository.
 
+* [AthenaElasticsearchConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaElasticsearchConnector)
 * [AthenaDocumentDBConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaDocumentDBConnector)
 * [AthenaDynamoDBConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaDynamoDBConnector)
 * [AthenaAwsCmdbConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaAwsCmdbConnector)
