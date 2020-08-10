@@ -1,4 +1,4 @@
-There are no known issues at this time, please consult our [FAQ](https://github.com/awslabs/aws-athena-query-federation/wiki/FAQ) for answers to commonly asked questions.
+Please consult our [FAQ](https://github.com/awslabs/aws-athena-query-federation/wiki/FAQ) for answers to commonly asked questions.
 
 1. [Federated Identity Not Always Populated](https://github.com/awslabs/aws-athena-query-federation/issues/26) - Certain call patterns will result in calls to your UDF or Connector which lack a principal arn or contain a principal arn of 'unknown'.
 1. There is a known issue with the jdbc connector that limits it to 64mbps scan rate for tables/engine which are not partitioned. Using partitioned tables unlocks significantly greater parallelism but unpartitioned tables appear to be running into some performance limit related to the JDBC driver (or its config). We are aware and investigating.
