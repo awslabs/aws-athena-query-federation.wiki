@@ -1,6 +1,7 @@
 # Available Connectors
 
 1. [AWS CMDB](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-aws-cmdb) - This connector enables Amazon Athena to communicate with various AWS Services (EC2, RDS, EMR, S3, etc...), making your AWS Resource inventory accessible via SQL.
+1. [Amazon Timestream](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-timestream) - This connector enables Amazon Athena to communicate with Timestream, making your tables accessible via Athena.
 1. [DynamoDB](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-dynamodb) - This connector enables Amazon Athena to communicate with DynamoDB, making your tables accessible via SQL.
 1. [DocumentDB](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-docdb) - This connector enables Amazon Athena to communicate with your DocumentDB instance(s), making your DocumentDB data accessible via SQL. The also works with any MongoDB compatible endpoint.
 1. [ElasticSearch](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-elasticsearch) - This connector enabled Amazon Athena to communicate with your elasticsearch instance(s), making your elasticsearch data accessible via SQL.
@@ -22,6 +23,7 @@ The Amazon Athena team maintains and updates a set of connectors that can 1-Clic
 Below are links to Athena's Official Connectors in Severless Application Repository.
 
 * [AthenaElasticsearchConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaElasticsearchConnector)
+* [AthenaTimestreamConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaTimestreamConnector)
 * [AthenaDocumentDBConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaDocumentDBConnector)
 * [AthenaDynamoDBConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaDynamoDBConnector)
 * [AthenaAwsCmdbConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaAwsCmdbConnector)
