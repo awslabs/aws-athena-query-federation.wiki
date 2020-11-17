@@ -2,6 +2,7 @@
 
 1. [AWS CMDB](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-aws-cmdb) - This connector enables Amazon Athena to communicate with various AWS Services (EC2, RDS, EMR, S3, etc...), making your AWS Resource inventory accessible via SQL.
 1. [Amazon Timestream](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-timestream) - This connector enables Amazon Athena to communicate with Timestream, making your tables accessible via Athena.
+1. [Amazon Neptune](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-neptune) - This connector enables Amazon Athena to communicate with your Amazon Neptune instance(s), making your graph data accessible via SQL.
 1. [DynamoDB](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-dynamodb) - This connector enables Amazon Athena to communicate with DynamoDB, making your tables accessible via SQL.
 1. [DocumentDB](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-docdb) - This connector enables Amazon Athena to communicate with your DocumentDB instance(s), making your DocumentDB data accessible via SQL. The also works with any MongoDB compatible endpoint.
 1. [ElasticSearch](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-elasticsearch) - This connector enabled Amazon Athena to communicate with your elasticsearch instance(s), making your elasticsearch data accessible via SQL.
@@ -12,7 +13,7 @@
 1. [Cloudwatch Metrics](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-cloudwatch-metrics) - This connector enables Amazon Athena to communicate with Cloudwatch Metrics, making your metrics data accessible via SQL.
 1. [TPCDS](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-tpcds) - This connector enables Amazon Athena to communicate with a source of randomly generated TPC-DS data for use in benchmarking and functional testing.
 
-Connectors for Amazon Neptune([PR #222](https://github.com/awslabs/aws-athena-query-federation/pull/222)) and Vertica([PR #220](https://github.com/awslabs/aws-athena-query-federation/pull/220)) are currently in-progress and being actively developed in pull requests linked here.
+Connectors for SAP HANA ([PR #233] (https://github.com/awslabs/aws-athena-query-federation/pull/233)) and Vertica([PR #220](https://github.com/awslabs/aws-athena-query-federation/pull/220)) are currently in-progress and being actively developed in pull requests linked here.
 
 Something missing? Have an idea for a source we should add? [Raise an issue](https://github.com/awslabs/aws-athena-query-federation/issues) and let us know.
 
@@ -22,6 +23,7 @@ The Amazon Athena team maintains and updates a set of connectors that can 1-Clic
 
 Below are links to Athena's Official Connectors in Severless Application Repository.
 
+* [AthenaNeptuneConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaNeptuneConnector)
 * [AthenaElasticsearchConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaElasticsearchConnector)
 * [AthenaTimestreamConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaTimestreamConnector)
 * [AthenaDocumentDBConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaDocumentDBConnector)
