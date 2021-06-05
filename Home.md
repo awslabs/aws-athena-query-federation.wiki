@@ -4,8 +4,6 @@ The Amazon Athena Query Federation SDK allows you to customize Amazon Athena wit
 
 We've written integrations with more than 20 databases, storage formats, and live APIs in order to refine this interface and balance flexibility with ease of use. We hope that making this SDK and initial set of connectors Open Source will allow us to continue to improve the experience and performance of Athena Query Federation.
 
-This functionality is currently in **Public Preview** while customers provide us feedback on usability, ease of using the service or building new connectors. We do not recommend that you use these connectors in production or use this preview to make assumptions about the performance of Athena’s Federation features. As we receive more feedback, we will make improvements to the preview and lift raise limits associated with query/connector performance, APIs, SDKs, and user experience. The best way to understand the performance of Athena Data Source Connectors is to run a benchmark when they become generally available (GA) or review our performance guidance.
-
 ### Useful Pages
 
 1. [AWS Docs: Athena Query Federation](https://docs.aws.amazon.com/athena/latest/ug/connect-to-a-data-source.html)
