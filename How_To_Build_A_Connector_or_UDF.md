@@ -61,10 +61,20 @@ Ok, now we are ready to try running some queries using our new connector. Some g
 
 ```sql
 USING 
-FUNCTION extract_tx_id(value ROW(id INT, completed boolean) ) RETURNS INT TYPE LAMBDA_INVOKE WITH (lambda_name = '<function_name>'),
-FUNCTION decrypt(payload VARCHAR ) RETURNS VARCHAR TYPE LAMBDA_INVOKE WITH (lambda_name = '<function_name>')
-SELECT year, month, day, account_id, decrypt(encrypted_payload) as decrypted_payload, extract_tx_id(transaction) as tx_id
-FROM "lambda:<function_name>".schema1.table1 WHERE year=2017 AND month=11 AND day=1;
+EXTERNAL FUNCTION extract_tx_id(value ROW(id INT, completed boolean)) 
+		RETURNS INT LAMBDA '<function_name>',
+EXTERNAL FUNCTION decrypt(payload VARCHAR) 
+		RETURNS VARCHAR LAMBDA '<function_name'
+SELECT year,
+         month,
+         day,
+         account_id,
+         decrypt(encrypted_payload) AS decrypted_payload,
+         extract_tx_id(transaction) AS tx_id
+FROM "lambda:<function_name>".schema1.table1
+WHERE year=2017
+        AND month=11
+        AND day=1;
 ```
 
 *note that the <function_name> corresponds to the name of your Lambda function.
