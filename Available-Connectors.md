@@ -13,6 +13,18 @@
 1. [Cloudwatch Logs](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-cloudwatch) - This connector enables Amazon Athena to communicate with Cloudwatch, making your log data accessible via SQL.
 1. [Cloudwatch Metrics](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-cloudwatch-metrics) - This connector enables Amazon Athena to communicate with Cloudwatch Metrics, making your metrics data accessible via SQL.
 1. [TPCDS](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-tpcds) - This connector enables Amazon Athena to communicate with a source of randomly generated TPC-DS data for use in benchmarking and functional testing.
+1. [Cloudera Hive](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-cloudera-hive/) This connector enables Amazon Athena to communicate with your Cloudera Hive instance(s), making your Cloudera Hive data accessible via SQL.
+1. [Cloudera Impala](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-cloudera-impala/) This connector enables Amazon Athena to communicate with your Cloudera Impala instance(s), making your Cloudera Impala data accessible via SQL.
+1. [DataLake Gen 2 (Azure)](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-datalakegen2/) This connector enables Amazon Athena to communicate with your DataLake Gen 2 (Azure) instance(s), making your DataLake Gen 2 (Azure) data accessible via SQL.
+1. [Google BigQuery](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-google-bigquery/) This connector enables Amazon Athena to communicate with your Google BigQuery instance(s), making your Google BigQuery data accessible via SQL.
+1. [Hortonworks Hive](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-hortonworks-hive/) This connector enables Amazon Athena to communicate with your Hortonworks Hive instance(s), making your Hortonworks Hive data accessible via SQL.
+1. [Oracle](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-oracle/) This connector enables Amazon Athena to communicate with your Oracle instance(s), making your Oracle data accessible via SQL.
+1. [SAP HANA](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-saphana/) This connector enables Amazon Athena to communicate with your SAP HANA instance(s), making your SAP HANA data accessible via SQL.
+1. [Snowflake](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-snowflake/) This connector enables Amazon Athena to communicate with your Snowflake instance(s), making your Snowflake data accessible via SQL.
+1. [SqlServer](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-sqlserver/) This connector enables Amazon Athena to communicate with your SqlServer instance(s), making your SqlServer data accessible via SQL.
+1. [Synapse](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-synapse/) This connector enables Amazon Athena to communicate with your Synapse instance(s), making your Synapse data accessible via SQL.
+1. [Teradata](https://github.com/awslabs/aws-athena-query-federation/tree/master/athena-teradata/) This connector enables Amazon Athena to communicate with your Teradata instance(s), making your Teradata data accessible via SQL.
+
 
 
 Something missing? Have an idea for a source we should add? [Raise an issue](https://github.com/awslabs/aws-athena-query-federation/issues) and let us know.
@@ -35,7 +47,19 @@ Below are links to Athena's Official Connectors in Severless Application Reposit
 * [AthenaHBaseConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaHBaseConnector)
 * [AthenaTPCDSConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaTPCDSConnector)
 * [AthenaCloudwatchMetricsConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaCloudwatchMetricsConnector)
+* [AthenaOracleConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaOracleConnector)
+* [AthenaGoogleBigQueryConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaGoogleBigQueryConnector)
+* [AthenaSqlServerConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaSqlServerConnector)
+* [AthenaSynapseConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaSynapseConnector)
+* [AthenaDataLakeGen2Connector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaDataLakeGen2Connector)
+* [AthenaSnowflakeConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaSnowflakeConnector)
+* [AthenaSaphanaConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaSaphanaConnector)
+* [AthenaClouderaHiveConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaClouderaHiveConnector)
+* [AthenaClouderaImpalaConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaClouderaImpalaConnector)
+* [AthenaHortonworksHiveConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaHortonworksHiveConnector)
+* [AthenaTeradataConnector](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaTeradataConnector)
 * [AthenaUserDefinedFunctions](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:us-east-1:292517598671:applications/AthenaUserDefinedFunctions)
+
 
 You can of course choose to build and deploy your own copy of these connectors from source by getting a copy of the code in this repository and then using our [Connector Publish Tool](Connector_Publish_Tool) to create your own Serverless Application Repository package.
 
