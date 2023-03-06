@@ -100,7 +100,7 @@ Next, create ***LambdaExecutionPolicy.json***
 
 This policy identifies the Permissions such as writing to Cloudwatch logs or accessing S3 location all necessary for Lambda to execute Federated query.
 
-Before continuing please make sure that you have [AWS cli](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) installed, as well as the[JAR file for Postgres connector](https://github.com/awslabs/aws-athena-query-federation/wiki/Building-aws-athena-query-federation-using-container_env) available.
+Before continuing please make sure that you have [AWS cli](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) installed, as well as the [JAR file for Postgres connector](https://github.com/awslabs/aws-athena-query-federation/wiki/Building-aws-athena-query-federation-using-container_env) available.
 
 ## Part 2: Create IAM Roles and Policies
 
@@ -157,8 +157,8 @@ aws lambda create-function --function-name <--LAMBDA FUNCTION NAME--> \
 --code file://code.json \
 --handler com.amazonaws.athena.connectors.postgresql.<--COMPOSITE HANDLER--> \
 --role arn:aws:iam::870796327573:role/LambdaPostgresConnectorRole \
---memory-size 3008
-`--timeout 900`
+--memory-size 3008 \
+--timeout 900
 ```
 
 
