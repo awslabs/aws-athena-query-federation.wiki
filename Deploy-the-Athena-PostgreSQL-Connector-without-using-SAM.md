@@ -182,7 +182,7 @@ First being adding necessary environment variables. Navigate to newly created La
 
 
 - **default**:
-The default connection string is used when the catalog in the Athena quer is "lambda:your_postgres_lambda". Catalog specific Connection Strings can be added later. Format: `${DatabaseType}://${NativeJdbcConnectionString}`.
+The default connection string is used when the catalog in the Athena query is "lambda:your_postgres_lambda". Catalog specific Connection Strings can be added later. Format: `${DatabaseType}://${NativeJdbcConnectionString}`.
 - **default_scale**:
 Default value for scale of type Numeric, representing the decimal digits in the fractional part, to the right of the decimal point.
 - **disable_spill_encryption**:
