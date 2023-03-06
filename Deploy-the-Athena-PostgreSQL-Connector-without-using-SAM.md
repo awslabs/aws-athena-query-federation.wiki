@@ -177,17 +177,16 @@ Maximum Lambda invocation runtime in seconds. (min 1 - 900 max)
 Once Lambda is deployed we need to take a couple more steps before we can start executing queries against it.
 
 First being adding necessary environment variables. Navigate to newly created Lambda, select `Configurations` → `Environment Variables` and add the following:
-[Image: Screenshot 2023-03-06 at 10.52.41 AM.png]
 
-**default:**
-The default connection string is used when catalog is "lambda:${LambdaFunctionName}". Catalog specific Connection Strings can be added later. Format: ${DatabaseType}://${NativeJdbcConnectionString}.
-**default_scale**
+- **default**:
+The default connection string is used when catalog is "lambda:${LambdaFunctionName}". Catalog specific Connection Strings can be added later. Format: `${DatabaseType}://${NativeJdbcConnectionString}`.
+- **default_scale**:
 Default value for scale of type Numeric, representing the decimal digits in the fractional part, to the right of the decimal point.
-**disable_spill_encryption**
+- **disable_spill_encryption**:
 If set to 'false' data spilled to S3 is encrypted with AES GCM
-**spill_bucket**
+- **spill_bucket**:
 The name of the bucket where this function can spill data.
-**spill_prefix**
+- **spill_prefix**:
 The prefix within SpillBucket where this function can spill data.
 
 Finally, if your Postgres instance is located in a **VPC**, navigate to `Configuration` → `VPC` and add the applicable VPC, subnets and security groups.
