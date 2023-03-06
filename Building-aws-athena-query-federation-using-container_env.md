@@ -1,4 +1,4 @@
-## This is intended to be run on a linux (a cloud9 linux instance will suffice)
+## This is intended to be run on linux with docker installed (a cloud9 linux instance will suffice)
 
 ## Setup the docker image and container_env script
 
