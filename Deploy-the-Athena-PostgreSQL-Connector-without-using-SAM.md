@@ -136,7 +136,7 @@ Now we will upload the JAR file to an S3 bucket.
 aws s3 cp ./<path>/<to>/<connector_jar_file> s3://<bucket_name>/<path_where_to_save_file>
 ```
 
-Last, we will create a file ***code.json,* **to store the location of our code.
+Last, we will create a file ***code.json***, to store the location of our code.
 
 ***code.json***
 
