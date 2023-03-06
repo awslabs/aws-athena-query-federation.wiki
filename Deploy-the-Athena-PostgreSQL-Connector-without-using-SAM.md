@@ -203,7 +203,7 @@ Then, continue to ***Create data source**.*
 
 ![Screenshot 2023-03-06 at 12 28 10 PM](https://user-images.githubusercontent.com/111004764/223194667-5e7e00bc-09cd-408d-94f1-bdf58c1864f2.png)
 
-Search for ***PostgreSQL,* **select icon and **Next**.
+Search for ***PostgreSQL,*** select icon and **Next**.
 
 ![Screenshot 2023-03-06 at 12 29 04 PM](https://user-images.githubusercontent.com/111004764/223194612-a74c03f5-ab8e-487b-94fe-f0b4f6097d9b.png)
 
