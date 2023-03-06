@@ -21,7 +21,7 @@ RUN amazon-linux-extras install epel -y
 
 RUN yum -y install yum-utils && yum-config-manager --enable epel && yum-config-manager --add-repo https://cli.github.com/packages/rpm/gh-cli.repo
 
-RUN yum -y update && yum -y install java-11-amazon-corretto krb5-workstation krb5-libs krb5-auth-dialog libkadm5 json-c-devel which tar gzip unzip wget less groff glibc vim rpm rpm-build.x86_64 git python3 python3-pip jq.x86_64 libxml2.x86_64 curl zip
+RUN yum -y update && yum -y install java-11-amazon-corretto json-c-devel which tar gzip unzip wget less groff glibc vim rpm rpm-build.x86_64 git python3 python3-pip jq.x86_64 libxml2.x86_64 curl zip
 
 RUN pip3 install lxml beautifulsoup4
 
