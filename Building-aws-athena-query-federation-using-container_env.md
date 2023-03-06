@@ -90,5 +90,5 @@ cd aws-athena-query-federation
 
 IMAGE=athena-federation-dev ~/docker_images/env.sh bash
 
-mvn clean install -T 2C -DskipTests
+mvn clean install -T 2C
 ```
