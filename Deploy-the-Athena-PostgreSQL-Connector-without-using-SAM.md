@@ -178,6 +178,9 @@ Once Lambda is deployed we need to take a couple more steps before we can start 
 
 First being adding necessary environment variables. Navigate to newly created Lambda, select `Configurations` → `Environment Variables` and add the following:
 
+<img width="1069" alt="Screenshot 2023-03-06 at 10 52 41 AM" src="https://user-images.githubusercontent.com/111004764/223227830-05ec07f9-450a-4ea0-bdda-9fa500ce4eeb.png">
+
+
 - **default**:
 The default connection string is used when catalog is "lambda:${LambdaFunctionName}". Catalog specific Connection Strings can be added later. Format: `${DatabaseType}://${NativeJdbcConnectionString}`.
 - **default_scale**:
