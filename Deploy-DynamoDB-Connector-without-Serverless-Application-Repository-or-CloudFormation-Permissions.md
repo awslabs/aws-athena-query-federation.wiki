@@ -1,8 +1,10 @@
 This page is meant to be used by users of Athena Federation who want to use the DynamoDB connector but do not have the IAM permissions in their organization to use SAR or CFN. The following is a script you can use to manually perform the actions that using SAR and CFN would do for you.
 
+[Follow this guide](https://github.com/awslabs/aws-athena-query-federation/wiki/Building-aws-athena-query-federation-using-container_env) to set up your development environment, including cloning the repository and building the modules. This page assumes you are using the same java and maven versions as the development environment in the guide.
+
 Please fulfill the following prereqs first:
 - Export AWS credentials to terminal environment variables (or, just use your ~/.aws/credentials file) with permissions to create roles/policies in IAM, upload to SAR, and create a lambda.
-- Clone the Athena Federation github repository and `cd` into it.
+- `cd` into your Athena Federation repository.
 - Set the following environment variables:
 
 ```
