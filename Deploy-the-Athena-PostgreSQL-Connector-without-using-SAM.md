@@ -107,7 +107,7 @@ Before continuing please make sure that you have [AWS cli](https://docs.aws.amaz
 First we are going to create an IAM role for the Lambda:
 
 ```
-aws create-role --role-name <--ROLE NAME--> --assume-role-policy-document file://AssumePolicyDocument.json --region <--REGION-->
+aws iam create-role --role-name <--ROLE NAME--> --assume-role-policy-document file://AssumePolicyDocument.json --region <--REGION-->
 ```
 
 Next, create IAM Policy: 
