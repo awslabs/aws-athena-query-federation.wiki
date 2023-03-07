@@ -156,7 +156,7 @@ aws lambda create-function --function-name <--LAMBDA FUNCTION NAME--> \
 --runtime java11 \
 --code file://code.json \
 --handler com.amazonaws.athena.connectors.postgresql.<--COMPOSITE HANDLER--> \
---role arn:aws:iam::870796327573:role/LambdaPostgresConnectorRole \
+--role <--Lambda Role Name ARN-->
 --memory-size 3008 \
 --timeout 900
 ```
