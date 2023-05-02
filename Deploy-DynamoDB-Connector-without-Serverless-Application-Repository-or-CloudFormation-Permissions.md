@@ -3,7 +3,7 @@ This page is meant to be used by users of Athena Federation who want to use the 
 [Follow this guide](https://github.com/awslabs/aws-athena-query-federation/wiki/Building-aws-athena-query-federation-using-container_env) to set up your development environment. You should clone the repository, but you do not need to build the modules. This page assumes you are using the same java and gh cli versions as the development environment in the guide.
 
 Please fulfill the following prereqs first:
-- Export AWS credentials to terminal environment variables (or, just use your ~/.aws/credentials file) with permissions to create roles/policies in IAM, upload to SAR, and create a lambda.
+- Export AWS credentials to terminal environment variables (or, just use your ~/.aws/credentials file) with permissions to create roles/policies in IAM, upload to S3, and create a lambda.
 - `cd` into your Athena Federation repository.
 
 
