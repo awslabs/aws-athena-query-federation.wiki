@@ -1,13 +1,15 @@
 This page is meant to be used by users of Athena Federation who want to use the DynamoDB connector but do not have the IAM permissions in their organization to use SAR or CFN. The following is a script you can use to manually perform the actions that using SAR and CFN would do for you.
 
-[Follow this guide](https://github.com/awslabs/aws-athena-query-federation/wiki/Building-aws-athena-query-federation-using-container_env) to set up your development environment, including cloning the repository and building the modules. This page assumes you are using the same java and maven versions as the development environment in the guide.
+[Follow this guide](https://github.com/awslabs/aws-athena-query-federation/wiki/Building-aws-athena-query-federation-using-container_env) to set up your development environment. You should clone the repository, but you do not need to build the modules. This page assumes you are using the same java and gh cli versions as the development environment in the guide.
 
 Please fulfill the following prereqs first:
 - Export AWS credentials to terminal environment variables (or, just use your ~/.aws/credentials file) with permissions to create roles/policies in IAM, upload to SAR, and create a lambda.
 - `cd` into your Athena Federation repository.
-- Set the following environment variables:
 
+
+Paste the following into your terminal. Then use your text editor of choice to set the variables in `env_vars.sh`.
 ```
+cat <<EOF > env_vars.sh 
 export REGION=<customer region>
 export ACCOUNT_ID=<customer account id>
 export BUCKET_NAME=<s3 bucket to use for hosting jar and spilled data. do not include the s3:// prefix. you will need to make this if it does not exist!>
@@ -15,9 +17,14 @@ export BUCKET_KEY=<path to file in s3, for example jars/ddb>
 export ROLE_NAME=<name of role in IAM for your connector to use>
 export POLICY_NAME=<name of policy in IAM for your connector to use>
 export LAMBDA_FUNCTION_NAME=<function name you want>
+EOF
 ```
+
 Now you can just paste the following. If you are curious about what each step is doing, there are comments in the script.
 ```
+# source environment variables
+source env_vars.sh
+
 # make a directory for the resources we need
 mkdir manual_upload
 cd manual_upload
@@ -108,10 +115,12 @@ aws iam create-role --role-name $ROLE_NAME --assume-role-policy-document file://
 aws iam create-policy --policy-name $POLICY_NAME --policy-document file://iam_policy.json
 aws iam attach-role-policy --role-name $ROLE_NAME --policy-arn arn:aws:iam::$ACCOUNT_ID:policy/$POLICY_NAME
 
-# Step 3 - package and upload Athena DynamoDB Connector JAR to s3
+# Step 3 - upload Athena DynamoDB Connector JAR to s3
 cd ..
-mvn clean install -DskipTests -T 8
-aws s3 cp athena-dynamodb/target/athena-dynamodb-2022.47.1.jar s3://$BUCKET_NAME/$BUCKET_KEY
+export LATEST_VERSION=$(gh release list --exclude-drafts -L 1 | sed 's/.*\s\+Latest\s\+v\(.*\)\s\+.*/\1/g')
+export RELEASE_NAME=v$LATEST_VERSION
+gh release download $RELEASE_NAME -p "athena-dynamodb-$LATEST_VERSION.jar" -D manual_upload
+aws s3 cp manual_upload/athena-dynamodb-$LATEST_VERSION.jar s3://$BUCKET_NAME/$BUCKET_KEY
 
 # Step 4 - create lambda
 cd manual_upload
@@ -122,13 +131,17 @@ cat <<EOF > code.json
 }
 EOF
 
+# wait a few seconds for IAM creation to settle, otherwise trust policy won't be ready sometimes.
+sleep 5
+
 aws lambda create-function --function-name $LAMBDA_FUNCTION_NAME \
 --runtime java11 \
 --code file://code.json \
 --handler com.amazonaws.athena.connectors.dynamodb.DynamoDBCompositeHandler \
 --role arn:aws:iam::$ACCOUNT_ID:role/$ROLE_NAME \
 --memory-size 3008 \
---timeout 900
+--timeout 900 \
+--environment "Variables={spill_bucket=$BUCKET_NAME,spill_prefix=athena-spill,disable_spill_encryption=false}"
 
 # now clean up
 cd ..
