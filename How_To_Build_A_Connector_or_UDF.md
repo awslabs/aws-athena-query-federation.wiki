@@ -10,11 +10,11 @@ We've built a detailed tutorial that walks your through how to get, build, and d
 
 ### Step 2: Install Development Tools (Pre-Requisites)
 
-This step is optional if you already have a development environment with Apache Maven, the AWS CLI, and the AWS SAM build tool for Serverless Applications.
+This step is optional if you already have a development environment with Apache Maven, the AWS CLI, the GitHub CLI, and the AWS SAM build tool for Serverless Applications.
 
 If you are using linux and you have docker installed, you can just follow this guide to setup your development environment easily: https://github.com/awslabs/aws-athena-query-federation/wiki/Building-aws-athena-query-federation-using-container_env
 
-Otherwise, you can run the `./tools/prepare_dev_env.sh` script in the root of the github project you checked out. To ensure your terminal can see the new tools we installed run `source ~/.profile` or open a fresh terminal. If you skip this step you will get errors later about the aws cli or sam build tool not being able to publish your connector.
+Otherwise, if you are on a mac, you can run the `./tools/prepare_dev_env.sh` script in the root of the github project you checked out. To ensure your terminal can see the new tools we installed run `source ~/.profile` or open a fresh terminal. If you skip this step you will get errors later about the aws cli or sam build tool not being able to publish your connector.
 
 Now run `mvn clean install` from the athena-federation-sdk directory within the github project you checked out earlier. 
 
