@@ -5,6 +5,7 @@
 1. [Available Connectors](https://github.com/awslabs/aws-athena-query-federation/wiki/Available-Connectors)
 1. [Federation Features](Features)
 1. [How To Build/Deploy](How_To_Build_A_Connector_or_UDF)
+1. [Deploy a Connector without Serverless Application Repository](https://github.com/awslabs/aws-athena-query-federation/wiki/Deploy-a-Connector-without-Serverless-Application-Repository)
 1. [Frequently Asked Questions](FAQ)
 1. [Common Problems](Common_Problems)
 1. [Pre-requisites](Installation_Prerequisites)
