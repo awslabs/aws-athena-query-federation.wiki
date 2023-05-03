@@ -12,6 +12,7 @@ We've written integrations with more than 20 databases, storage formats, and liv
 1. [Available Connectors](https://github.com/awslabs/aws-athena-query-federation/wiki/Available-Connectors)
 1. [Federation Features](Features)
 1. [How To Build A Connector or UDF](How_To_Build_A_Connector_or_UDF)
+1. [Deploy a Connector without Serverless Application Repository](https://github.com/awslabs/aws-athena-query-federation/wiki/Deploy-a-Connector-without-Serverless-Application-Repository)
 1. [Gathering diagnostic info for support](Gather_Diagnostic_Info)
 1. [Frequently Asked Questions](FAQ)
 1. [Common Problems](Common_Problems)
