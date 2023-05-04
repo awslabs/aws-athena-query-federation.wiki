@@ -31,18 +31,10 @@ If you are following along with the [athena-example](https://github.com/awslabs/
 
 ### Step 4: Package and Deploy Your New Connector
 
-We have two options for deploying our connector: directly to Lambda or via Serverless Application Repository. We'll do both below.
+For fast development, we can bypass the standard Serverless Application Repository setup by directly deploying our CloudFormation stack,
+which will create all our IAM policies/roles and the Lambda function on our behalf.
 
-*Publish Your Connector To Serverless Application Repository*
-
-Run `../tools/publish.sh S3_BUCKET_NAME athena-example` to publish the connector to your private AWS Serverless Application Repository. This will allow users with permission to do so, the ability to deploy instances of the connector via 1-Click form.
-
-If the publish command gave you an error about the aws cli or sam tool not recognizing an argument, you likely forgot to source the new bash profile after
-updating your development environment so run `source ~/.profile` and try again.
-
-Then you can navigate to [Serverless Application Repository](https://console.aws.amazon.com/serverlessrepo/) to search for your application and deploy it before using it from Athena.
-
-(Alternatively you can publish your connector directly to Lambda but for simplicity this tutorial uses Serverless Application Repository.)
+`cd` into the connector module and run `sam deploy --template-file <template_file>.yaml -g`. You can add the `--profile` flag if you want to use a specific profile in your `~/.aws/config`. Follow the guided prompts, making sure to use a lowercase name for your catalog and lambda function when providing the parameter options. Once the deployment finishes, you should be able to see your stack in CloudFormation and your Lambda function should have been created.
 
 ### Step 6: Validate our Connector.
 
