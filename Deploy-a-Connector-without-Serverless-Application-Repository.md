@@ -21,7 +21,7 @@ gh release download $RELEASE_NAME -p "$CONNECTOR_MODULE-$LATEST_VERSION.jar" -D 
 sed -i "s#CodeUri: \"./target/.*\"#CodeUri: \"./target/$CONNECTOR_MODULE-$LATEST_VERSION.jar\"#" $CONNECTOR_MODULE.yaml
 ```
 
-Now paste the following and follow the interactive SAM deployment. Once you are done, you will be able to see your successfully deployed CloudFormation stack in your AWS account.
+Now paste the following and follow the interactive SAM deployment. You can append the `--profile` flag if you want to use an existing profile for credentials. Once you are done, you will be able to see your successfully deployed CloudFormation stack in your AWS account.
 
 ```
 sam deploy -g --template-file $CONNECTOR_MODULE.yaml
