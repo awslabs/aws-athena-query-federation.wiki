@@ -6,3 +6,4 @@ Please consult our [FAQ](https://github.com/awslabs/aws-athena-query-federation/
 1. If you are seeing slow performance or excessive throttling while using the cloudwatch-metrics connector, we recommend limiting you Lambda function to a concurrency of 2 by settings it to use reserved capacity.
 1. DDL statements (show tables, describe catalog.database.table) will not work with databases or tables that contain special characters.
 1. Using connectors or UDFs in Views are not supported.
+1. Lake Formation row level filtering is currently not a supported feature of UDFs.
