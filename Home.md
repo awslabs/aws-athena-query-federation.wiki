@@ -20,7 +20,7 @@ We've written integrations with more than 20 databases, storage formats, and liv
 1. [Known Limitations & Open Issues](Limitations_And_Issues)
 1. [Predicate Pushdown How-To](Predicate-Pushdown-How-To)
 1. [Java Doc](https://awslabs.github.io/aws-athena-query-federation/)
-
+1. [Query Passthrough](Query_PassThrough)
 ### Helpful Videos
 
 1. [Intro Video](https://youtu.be/tZia_5qxPkY)
